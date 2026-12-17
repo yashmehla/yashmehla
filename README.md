@@ -9,7 +9,7 @@ Leading engineering at **CodeLABS (JMIT)** · Open to open-source collaboration.
 - **[CodeLABS Platform](https://thecodelabs.org)** ([repo](https://github.com/yashmehla/codelabs-home)) — Club platform with `/verify` credential checks, `pdf-lib`/`fontkit` A4 certificate PDFs, Resend email delivery, IST event auto-sync, and RBAC admin panel.
 - **[CodeLABS Apply](https://apply.thecodelabs.org)** ([repo](https://github.com/yashmehla/codelabs-apply)) — Cohort recruitment pipeline with Tally API sync, 3-tier RBAC, automated & bulk Resend notifications, and stage-wise CSV exports.
 - **[UniPYQ](https://github.com/yashmehla/unipyq)** — Academic PYQ & resource platform built on Next.js 15, Supabase PostgreSQL RLS, presigned R2/S3 uploads, and subject code equivalency.
-- **[ThePortal](https://github.com/yashmehla/theportal)** — Real-time campus community forum & live chat powered by Next.js 16, NextAuth v5, MongoDB, and Pusher.
+- **[ThePortal](https://portal.mxhl.in)** — Real-time campus community forum & live chat powered by Next.js 16, NextAuth v5, MongoDB, and Pusher.
 
 ### Stack
 
